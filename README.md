@@ -18,7 +18,7 @@
 
 | Project                                                                                                                                                            |
 |:-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [bugpipe](https://github.com/rly0nheart/bugpipe) <br/> Unofficial Python client for Buganizer; the Google Issue Tracking system.                                           |
+| [bugpipe](https://github.com/rly0nheart/bugpipe) <br/> Unofficial Python client for the Google Issue Tracking system (Buganizer).                                           |
 | [pyahmia](https://github.com/rly0nheart/pyahmia) <br/> Search hidden services on the Tor network.                                                                  |
 | [knewkarma](https://github.com/rly0nheart/knewkarma) <br/> Zero-auth toolkit for Reddit data analysis.                                                             |
 | [octosuite](https://github.com/bellingcat/octosuite) <br/> Terminal-based toolkit for GitHub data analysis.                                                        |
