@@ -18,9 +18,9 @@
 
 | Project                                                                                                                                                            |
 |:-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [bugpipe](https://github.com/rly0nheart/bugpipe) <br/> Unofficial Python client for the Google Issue Tracking system (Buganizer).                                           |
-| [pyahmia](https://github.com/rly0nheart/pyahmia) <br/> Search hidden services on the Tor network.                                                                  |
-| [knewkarma](https://github.com/rly0nheart/knewkarma) <br/> Zero-auth toolkit for Reddit data analysis.                                                             |
+| [pyganizer](https://github.com/ritchiemwewa/pyganizer) <br/> Unofficial Python client for the Google Issue Tracking system (Buganizer).                                           |
+| [pyahmia](https://github.com/ritchiemwewa/pyahmia) <br/> Search hidden services on the Tor network.                                                                  |
+| [knewkarma](https://github.com/ritchiemwewa/knewkarma) <br/> Zero-auth toolkit for Reddit data analysis.                                                             |
 | [octosuite](https://github.com/bellingcat/octosuite) <br/> Terminal-based toolkit for GitHub data analysis.                                                        |
-| [libhuman](https://github.com/rly0nheart/libhuman) <br/> A pure Rust crate to convert numbers, sizes, durations, times, and percentages into human-readable formats. |
-| [updates-checker](https://github.com/rly0nheart/updates-checker/) <br/> A Rust library that checks for crate updates.                                                        |
+| [libhuman](https://github.com/ritchiemwewa/libhuman) <br/> A pure Rust crate to convert numbers, sizes, durations, times, and percentages into human-readable formats. |
+| [updates-checker](https://github.com/ritchiemwewa/updates-checker/) <br/> A Rust library that checks for crate updates.                                                        |
