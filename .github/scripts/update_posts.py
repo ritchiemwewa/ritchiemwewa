@@ -9,13 +9,13 @@ import requests
 import os
 from datetime import datetime, timezone
 
-RSS_FEED_URL = "https://rly0nheart.com/index.xml"
+RSS_FEED_URL = "https://mwewa/index.xml"
 README_PATH = "README.md"
 MAX_POSTS = 5
 MAX_ACTIVITY = 5
-GITHUB_USERNAME = "rly0nheart"
+GITHUB_USERNAME = "ritchiemwewa"
 GITHUB_TOKEN = os.getenv("GH_TOKEN")  # Optional, improves rate limits
-EXCLUDED_REPOS = ["rly0nheart"]  # Repos to exclude from activity feed
+EXCLUDED_REPOS = ["ritchiemwewa"]  # Repos to exclude from activity feed
 
 # Markers to identify where to insert content
 POSTS_START_MARKER = "<!-- BLOG-POSTS:START -->"
