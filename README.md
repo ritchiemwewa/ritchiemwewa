@@ -11,11 +11,11 @@
 ## Recent Activity
 
 <!-- GITHUB-ACTIVITY:START -->
-- **[blog](https://github.com/ritchiemwewa/blog)**: [dfa9118](https://github.com/ritchiemwewa/blog/commit/dfa91184f1f1af0fb0773ba22e0a4255a11a9b6c) - update projects links (December 18, 2026)
 - **[pyganizer](https://github.com/ritchiemwewa/pyganizer)**: Released [v0.1.5](https://github.com/ritchiemwewa/pyganizer/releases/tag/0.1.5) (December 18, 2026)
 - **[pyganizer](https://github.com/ritchiemwewa/pyganizer)**: [13d7bbe](https://github.com/ritchiemwewa/pyganizer/commit/13d7bbea9e8725493aba43a6d353612b189370be) - chore: minor renames in code (December 18, 2026)
 - **[pyganiser](https://github.com/ritchiemwewa/pyganiser)**: Released [v0.1.0](https://github.com/ritchiemwewa/pyganiser/releases/tag/0.1.0) (December 18, 2026)
 - **[pyganiser](https://github.com/ritchiemwewa/pyganiser)**: [de8871b](https://github.com/ritchiemwewa/pyganiser/commit/de8871b360766ecb72a7e9e935a4af849dd2d3ae) - fix: dont require CHANGELOG.md when building a Github release (December 18, 2026)
+- **[pyganiser](https://github.com/ritchiemwewa/pyganiser)**: [226547c](https://github.com/ritchiemwewa/pyganiser/commit/226547c053a44a8f73c5bf5a9892d7d7b6826663) - feat: dummy package for pyganizer (December 18, 2026)
 <!-- GITHUB-ACTIVITY:END -->
 
 ## Projects Showcase
