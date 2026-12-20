@@ -11,11 +11,11 @@
 ## Recent Activity
 
 <!-- GITHUB-ACTIVITY:START -->
-- **[pyganizer](https://github.com/ritchiemwewa/pyganizer)**: Released [v0.1.5](https://github.com/ritchiemwewa/pyganizer/releases/tag/0.1.5) (December 18, 2026)
-- **[pyganizer](https://github.com/ritchiemwewa/pyganizer)**: [13d7bbe](https://github.com/ritchiemwewa/pyganizer/commit/13d7bbea9e8725493aba43a6d353612b189370be) - chore: minor renames in code (December 18, 2026)
-- **[pyganiser](https://github.com/ritchiemwewa/pyganiser)**: Released [v0.1.0](https://github.com/ritchiemwewa/pyganiser/releases/tag/0.1.0) (December 18, 2026)
-- **[pyganiser](https://github.com/ritchiemwewa/pyganiser)**: [de8871b](https://github.com/ritchiemwewa/pyganiser/commit/de8871b360766ecb72a7e9e935a4af849dd2d3ae) - fix: dont require CHANGELOG.md when building a Github release (December 18, 2026)
-- **[pyganiser](https://github.com/ritchiemwewa/pyganiser)**: [226547c](https://github.com/ritchiemwewa/pyganiser/commit/226547c053a44a8f73c5bf5a9892d7d7b6826663) - feat: dummy package for pyganizer (December 18, 2026)
+- **[blog](https://github.com/ritchiemwewa/blog)**: [f2eeead](https://github.com/ritchiemwewa/blog/commit/f2eeead4b1eaefffe521f9ae394b91a9312b8d41) - Show copyright in footer (December 20, 2026)
+- **[blog](https://github.com/ritchiemwewa/blog)**: [9d31659](https://github.com/ritchiemwewa/blog/commit/9d316596149c92b209f5fde5919ccf75893862df) - force dark mode as default theme (December 20, 2026)
+- **[blog](https://github.com/ritchiemwewa/blog)**: [5363139](https://github.com/ritchiemwewa/blog/commit/5363139da355bd2f2c7dd787a55fe1acb943e682) - Use monochrome theme (December 20, 2026)
+- **[pyganizer](https://github.com/ritchiemwewa/pyganizer)**: Released [v0.1.6](https://github.com/ritchiemwewa/pyganizer/releases/tag/0.1.6) (December 20, 2026)
+- **[pyganizer](https://github.com/ritchiemwewa/pyganizer)**: [2d4375b](https://github.com/ritchiemwewa/pyganizer/commit/2d4375b3d2bbb2e83c256d5f6d9fe1ff05c1c930) - chore: Changelog page on the docs site (December 19, 2026)
 <!-- GITHUB-ACTIVITY:END -->
 
 ## Projects Showcase
