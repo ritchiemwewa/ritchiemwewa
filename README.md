@@ -11,9 +11,9 @@
 ## Recent Activity
 
 <!-- GITHUB-ACTIVITY:START -->
-- **[blog](https://github.com/ritchiemwewa/blog)**: [f2eeead](https://github.com/ritchiemwewa/blog/commit/f2eeead4b1eaefffe521f9ae394b91a9312b8d41) - Show copyright in footer (December 20, 2026)
-- **[blog](https://github.com/ritchiemwewa/blog)**: [9d31659](https://github.com/ritchiemwewa/blog/commit/9d316596149c92b209f5fde5919ccf75893862df) - force dark mode as default theme (December 20, 2026)
-- **[blog](https://github.com/ritchiemwewa/blog)**: [5363139](https://github.com/ritchiemwewa/blog/commit/5363139da355bd2f2c7dd787a55fe1acb943e682) - Use monochrome theme (December 20, 2026)
+- **[blog](https://github.com/ritchiemwewa/blog)**: [df071e3](https://github.com/ritchiemwewa/blog/commit/df071e349ec063e70df9e2b8520a52f667187c57) - Another update to the og image :) (December 21, 2026)
+- **[blog](https://github.com/ritchiemwewa/blog)**: [6db1e37](https://github.com/ritchiemwewa/blog/commit/6db1e3752b88418c495533b3eb130f587d9c5018) - update og image (December 21, 2026)
+- **[blog](https://github.com/ritchiemwewa/blog)**: [e00f7f7](https://github.com/ritchiemwewa/blog/commit/e00f7f7718ee754bf9a84cc46b0a9b2cd69d551c) - add og image (December 21, 2026)
 - **[pyganizer](https://github.com/ritchiemwewa/pyganizer)**: Released [v0.1.6](https://github.com/ritchiemwewa/pyganizer/releases/tag/0.1.6) (December 20, 2026)
 - **[pyganizer](https://github.com/ritchiemwewa/pyganizer)**: [2d4375b](https://github.com/ritchiemwewa/pyganizer/commit/2d4375b3d2bbb2e83c256d5f6d9fe1ff05c1c930) - chore: Changelog page on the docs site (December 19, 2026)
 <!-- GITHUB-ACTIVITY:END -->
