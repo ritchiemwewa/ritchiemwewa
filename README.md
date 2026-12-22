@@ -11,11 +11,11 @@
 ## Recent Activity
 
 <!-- GITHUB-ACTIVITY:START -->
-- **[pyganizer](https://github.com/ritchiemwewa/pyganizer)**: Released [v0.1.7](https://github.com/ritchiemwewa/pyganizer/releases/tag/0.1.7) (December 21, 2026)
-- **[pyganizer](https://github.com/ritchiemwewa/pyganizer)**: [114342c](https://github.com/ritchiemwewa/pyganizer/commit/114342ca7abc34f7a0c1af79737c6b8f8ac73b82) - chore: release 0.1.7 (December 21, 2026)
-- **[blog](https://github.com/ritchiemwewa/blog)**: [2be897e](https://github.com/ritchiemwewa/blog/commit/2be897e53b0684eef9959e3d0103264866801741) - update domain to ritchiemwewa.com (December 21, 2026)
-- **[blog](https://github.com/ritchiemwewa/blog)**: [df071e3](https://github.com/ritchiemwewa/blog/commit/df071e349ec063e70df9e2b8520a52f667187c57) - Another update to the og image :) (December 21, 2026)
-- **[blog](https://github.com/ritchiemwewa/blog)**: [6db1e37](https://github.com/ritchiemwewa/blog/commit/6db1e3752b88418c495533b3eb130f587d9c5018) - update og image (December 21, 2026)
+- **[blog](https://github.com/ritchiemwewa/blog)**: [3d5b686](https://github.com/ritchiemwewa/blog/commit/3d5b6862b0c16b1e9e71c05e124530a20c31b80a) - attach ritchiemwewa.com to the worker, turn off workers.dev urls (December 21, 2026)
+- **[blog](https://github.com/ritchiemwewa/blog)**: [7fbb8ea](https://github.com/ritchiemwewa/blog/commit/7fbb8eadcacb054d2800a9f55881cadd5632bdd1) - add wrangler.jsonc for cloudflare deployments (December 21, 2026)
+- **[blog](https://github.com/ritchiemwewa/blog)**: [50da4a1](https://github.com/ritchiemwewa/blog/commit/50da4a17d646a4f7fcd9ca8fdf9fa471dadd8041) - automatically get the latest hugo version (December 21, 2026)
+- **[knewkarma](https://github.com/ritchiemwewa/knewkarma)**: Released [v10.0.5](https://github.com/ritchiemwewa/knewkarma/releases/tag/10.0.5) (December 21, 2026)
+- **[knewkarma](https://github.com/ritchiemwewa/knewkarma)**: [6fb4135](https://github.com/ritchiemwewa/knewkarma/commit/6fb413579ad84288cc202e87d7151c4d700b759e) - chore: update changelog link (December 21, 2026)
 <!-- GITHUB-ACTIVITY:END -->
 
 ## Projects Showcase
