@@ -11,9 +11,11 @@
 ## Recent Activity
 
 <!-- GITHUB-ACTIVITY:START -->
-- **[thedevilseye](https://github.com/ritchiemwewa/thedevilseye)**: [1b195e9](https://github.com/ritchiemwewa/thedevilseye/commit/1b195e9443b27cc313c25d24acda8c220dacc835) - Merge pull request #10 from rly0nheart/rly0nheart-patch-1 (December 14, 2025)
-- **[thedevilseye](https://github.com/ritchiemwewa/thedevilseye)**: [886b7fb](https://github.com/ritchiemwewa/thedevilseye/commit/886b7fb5b900d37645f4d9fa65c338f8d2249894) - Update README with new project name and migration info (December 14, 2025)
-- **[thedevilseye](https://github.com/ritchiemwewa/thedevilseye)**: [2b13d1a](https://github.com/ritchiemwewa/thedevilseye/commit/2b13d1af9d2492512b69519a1db775bf670599a1) - Merge pull request #9 from rly0nheart/migration (September 27, 2025)
+- **[pyahmia](https://github.com/ritchiemwewa/pyahmia)**: Released [v0.11.6](https://github.com/ritchiemwewa/pyahmia/releases/tag/0.11.6) (December 23, 2026)
+- **[pyahmia](https://github.com/ritchiemwewa/pyahmia)**: [d60fa1c](https://github.com/ritchiemwewa/pyahmia/commit/d60fa1cfa870b2175b8fc49c7ea96275da5664ef) - fix: asset link in readme (December 23, 2026)
+- **[pyahmia](https://github.com/ritchiemwewa/pyahmia)**: [0fea35b](https://github.com/ritchiemwewa/pyahmia/commit/0fea35bc3a3ca920d16526b6e69cd9c40a2d2aad) - fix: asset link in readme (December 23, 2026)
+- **[pyahmia](https://github.com/ritchiemwewa/pyahmia)**: Released [v0.11.5](https://github.com/ritchiemwewa/pyahmia/releases/tag/0.11.5) (December 23, 2026)
+- **[pyahmia](https://github.com/ritchiemwewa/pyahmia)**: [ec3c93b](https://github.com/ritchiemwewa/pyahmia/commit/ec3c93b5b3454bf4294f0d579d2ca2afba6ab725) - fix: fix merge conflict (December 23, 2026)
 <!-- GITHUB-ACTIVITY:END -->
 
 ## Projects Showcase
