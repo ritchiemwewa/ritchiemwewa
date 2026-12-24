@@ -11,11 +11,11 @@
 ## Recent Activity
 
 <!-- GITHUB-ACTIVITY:START -->
+- **[pyganizer](https://github.com/ritchiemwewa/pyganizer)**: Released [v0.2.0](https://github.com/ritchiemwewa/pyganizer/releases/tag/0.2.0) (December 23, 2026)
+- **[pyganizer](https://github.com/ritchiemwewa/pyganizer)**: [8cb1a1e](https://github.com/ritchiemwewa/pyganizer/commit/8cb1a1e15ce1b1e19abe80778b8442b5b9695456) - feat(cli): write exports to ~/pyganizer with unix timestamps (December 23, 2026)
 - **[pyahmia](https://github.com/ritchiemwewa/pyahmia)**: Released [v0.11.6](https://github.com/ritchiemwewa/pyahmia/releases/tag/0.11.6) (December 23, 2026)
 - **[pyahmia](https://github.com/ritchiemwewa/pyahmia)**: [d60fa1c](https://github.com/ritchiemwewa/pyahmia/commit/d60fa1cfa870b2175b8fc49c7ea96275da5664ef) - fix: asset link in readme (December 23, 2026)
 - **[pyahmia](https://github.com/ritchiemwewa/pyahmia)**: [0fea35b](https://github.com/ritchiemwewa/pyahmia/commit/0fea35bc3a3ca920d16526b6e69cd9c40a2d2aad) - fix: asset link in readme (December 23, 2026)
-- **[pyahmia](https://github.com/ritchiemwewa/pyahmia)**: Released [v0.11.5](https://github.com/ritchiemwewa/pyahmia/releases/tag/0.11.5) (December 23, 2026)
-- **[pyahmia](https://github.com/ritchiemwewa/pyahmia)**: [ec3c93b](https://github.com/ritchiemwewa/pyahmia/commit/ec3c93b5b3454bf4294f0d579d2ca2afba6ab725) - fix: fix merge conflict (December 23, 2026)
 <!-- GITHUB-ACTIVITY:END -->
 
 ## Projects Showcase
